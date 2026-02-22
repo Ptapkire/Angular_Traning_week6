@@ -1,0 +1,98 @@
+<div class="container" style="margin-top: 1rem;">
+    <div>
+      <!-- Parent column - 01 -->
+      <div class="row">
+        <div class="col-5 Parent1">
+          <h1
+            style="margin-top: 80px; font-size:50px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">
+            How healthy are your finances?</h1>
+          &emsp;<p>Your gym workout routine keeps you fit and healthy.
+            It's time to get your money in shape too.
+            Get a <b>Financial Check-Up</b> that will get your money
+            off the couch and into the gym!
+          </p> <button type="button" class="btn btn-primary" data-toggle="modal" data-target="#bookSession"
+            style="width:190px; height: 50px; margin-top: 30px; box-shadow: 2px 2px 5px black; background-color: rgb(57, 57, 238);"><b>Book
+              a session &#8594;</b></button>
+   
+              <div class="modal fade" id="bookSession" tabindex="-1" role="dialog" aria-labelledby="loginModalLabel"
+              aria-hidden="true">
+        
+              <div class="modal-dialog" role="document">
+        
+                <div class="modal-content">
+        
+                  <div class="modal-header">
+        
+                    <h5 class="modal-title" id="exampleModalLabel">Book Your Session</h5>
+        
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+        
+                      <span aria-hidden="true">&times;</span>
+        
+                    </button>
+        
+                  </div>
+        
+                  <div class="modal-body">
+                    <!--===========BOOK A SESSION FORM=================-->
+                    <form (ngSubmit)="Booking(bookingform)" #bookingform="ngForm" >      
+                      <div class="form-group">
+                        <label for="BookingEmail">Email Id</label>
+                        <input type="email" class="form-control" id="BookingEmail" name="bookingmail" aria-describedby="emailHelp" [(ngModel)]="bookingmail">
+                       </div>
+                      <div class="form-group">
+                        <label for="BookingContactno">Contact No</label>
+                        <input type="tel" class="form-control" id="BookingContactno" name="bookingcontact" [(ngModel)]="bookingcontact">
+                      </div>
+                      <button type="submit" class="btn btn-primary">Book Session</button>
+                    </form>
+        
+                  </div>
+        
+                </div>
+        
+              </div>
+        
+            </div>
+  
+        </div> <!-- Parent column - 02 -->
+        <div class="col">
+          <!-- Inner row-01 -->
+          <div class="row">
+            <div class="col"></div>
+            <div class="col A">
+              <img src="{{navbar.imageUrl1}}" height="90%" width="110%" style="margin-top: 0.6rem;" alt="">
+            </div>
+            <div class="col B">
+              <img src="{{navbar.imageUrl2}}" height="100%" width="110%" alt="">
+            </div>
+          </div> <!-- Inner row-02 -->
+          <div class="row">
+            <div class="col"></div>
+            <div class="col-6 A">
+              <img src="{{navbar.imageUrl3}}" height="140%" width="150%" style="padding-right: 8.5rem;" alt="">
+            </div>
+            <div class="col-3 B">
+              <img src="{{navbar.imageUrl4}}" height="150%" width="130%" style="padding-right: 2rem;" alt="">
+            </div>
+          </div>
+          <!-- Inner row-03 -->
+          <div class="row" style="margin-top: 2.5rem;">
+            <div style="margin-left: 5rem;"></div>
+            <div class="col A">
+              <img src="{{navbar.imageUrl5}}" height="130%" width="110%" style="padding-left: 3rem;" alt="">
+            </div>
+            <div class="col B">
+              <img src="{{navbar.imageUrl6}}" height="150%" width="130%" style="padding-right:0.6rem" alt="">
+            </div>
+            <div class="col B">
+              <img src="{{navbar.imageUrl7}}" height="170%" width="120%"
+                style="padding-right: 1.3rem; padding-left: 1.5rem; padding-top: 1rem;" alt="">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  

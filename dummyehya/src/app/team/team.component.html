@@ -1,0 +1,20 @@
+<p id="p6">Managed by</p>
+<h2 class="heading">{{this.teams.heading}}</h2>
+
+<div class="container">
+    <div class="card-group">
+        <div class="card" *ngFor="let person of this.teams.personData" [style]="person.sty">
+            <div class="card-body">
+                <img src="{{person.url}}" class="card-img-top" alt="...">
+                <h3>{{person.name}}</h3>
+                <p>&#10004;{{person.qulification}}</p>
+                <p>&#10004;{{person.post}}</p>
+            </div>
+        </div>
+    </div>
+</div>
+<i class="fa fa-3x fa-quote-left" aria-hidden="true" style="color: cornflowerblue; margin-left: 3em;"></i>
+<div class="container" style="width: 60%;">
+    <h2 class="comment">"{{this.teams.comment}}"</h2>
+    <p class="p1">{{this.teams.author}}</p>
+</div>

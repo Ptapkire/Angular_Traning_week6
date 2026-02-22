@@ -1,0 +1,19 @@
+<div style='text-align:center; border:1px solid black;'>
+  <h1>
+    Welcome to {{title}}
+  </h1>
+  <span>{{title}} app is running!</span>
+   
+   <app-stock-item [stock]='stockObj' (toggleFavoriteOut)='toggleFavorite($event)'></app-stock-item>
+  <div style='margin-top:10px'>
+    <button (click)='changeStockObject()'>Change Stock</button>
+    <button (click)='changeStockPrice()'>Change Price</button>
+  </div>
+
+
+</div>
+
+<div style="text-align: center;">
+  <app-create-stock class='container'></app-create-stock>
+
+</div>

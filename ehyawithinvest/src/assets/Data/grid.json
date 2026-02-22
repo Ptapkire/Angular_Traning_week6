@@ -1,0 +1,15 @@
+[
+    {"col":"col-4","style1":"margin-right:-130px; margin-left:80px; margin-top: 28px","imgurl":"../../../assets/images/1st.png"},
+
+    {"col":"col-5","style1":"margin-left: 110px", "imgurl":"../../../assets/images/2nd.png"},
+
+    {"col":"col-7","style1":"margin-left: -14px; margin-top: 8px","imgurl":"../../../assets/images/3rd.png"},
+
+    {"col":"col-4","style1":"margin-left: -22px; margin-top: 8px","imgurl":"../../../assets/images/4th.png"},
+
+    {"col":"col-4","style1":"margin-top: -28px; margin-left:-40px; margin-right:-18px ","imgurl":"../../../assets/images/5th.png"},
+
+    {"col":"col-4","style1":"margin-top: -28px; margin-right:20px","imgurl":"../../../assets/images/6th.png"},
+
+    {"col":"col-4","style1":"margin-left: -45px; margin-top:8px","imgurl":"../../../assets/images/7th.png"}
+]

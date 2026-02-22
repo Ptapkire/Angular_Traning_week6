@@ -1,0 +1,36 @@
+.card{
+    border: none;
+}
+.heading{
+    margin-left: 2em;
+}
+#p6 {
+    color: darkcyan;
+    border-radius: 1rem;
+
+    margin-top: 10em;
+    margin-left: 5em;
+}
+
+
+.comment{
+
+    font-family: 'Bungee Inline', cursive;
+   
+   font-family: 'Dancing Script', cursive;
+   
+   font-family: 'Hurricane', cursive;
+   
+   font-family: 'Krona One', sans-serif;
+   
+   font-family: 'M PLUS 1 Code', sans-serif;
+   
+   font-family: 'Monoton', cursive;
+   
+   font-family: 'Staatliches', cursive;
+   
+   font-family: 'Ubuntu', sans-serif;
+   
+   
+   
+    }

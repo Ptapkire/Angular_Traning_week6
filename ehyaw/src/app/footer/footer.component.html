@@ -1,0 +1,33 @@
+<footer class="footall" style="padding-bottom: 5rem;">
+
+    <div class="bend"></div>
+
+    <div class="container">
+        <div class="row">
+            <div class="col" style="margin-left: 2em;">
+                <h2 class="foothead">{{this.footer.heading}}</h2>
+                <div class="row">
+                    <input class="form-control  mr-1 email" id="footinput" name="email" type="email" placeholder="Your Email"
+                    [(ngModel)]="footer.mail">
+                    
+
+                    <button class="btn btn-primary" (click)='SubmitMail($event,"typed value")' type="submit">Get Started</button>
+                </div>
+
+                <h6 id="deadline">{{this.footer.paragraph}}</h6>
+
+            </div>
+            <div class="col" style="margin-top: 10rem;" id="footcol2">
+                <div class="shadow-lg p-3 bg-white rounded" id="footrow2">
+                    <header id="footrow21"><i class="far fa-thumbs-up" id="icon"></i> {{this.footer.boxhead2}}</header>
+                    <p id="footrow22">{{this.footer.boxbody2}}</p>
+                </div>
+
+                <div class="shadow-lg p-3 mb-0 bg-white rounded " id="footrow1">
+                    <header id="footrow11"> <i class="far fa-thumbs-up" id=icon></i> {{this.footer.boxhead1}}</header>
+                    <p id="footrow12">{{this.footer.boxbody1}}</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>

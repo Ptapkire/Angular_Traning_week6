@@ -1,0 +1,75 @@
+<nav class="navbar navbar-expand-lg navbar-light  py-4 ">
+
+  <img src="assets/images/ehyaMang.png" width="300" height="80">
+
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+    aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+    <ul class="navbar-nav ml-auto">
+      <li class="nav-item active">
+        
+        <a class="nav-link" routerLink='/home' routerLinkActive='active'>Home &nbsp;<span class="sr-only">(current)</span></a>
+      </li>
+
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown"
+          aria-haspopup="true" aria-expanded="false">
+          About us
+        </a>
+        <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+          <a class="dropdown-item" href='/about#page1'>About Us</a>
+          <a class="dropdown-item" href='/about#page2'>Our Vision</a>
+        </div>&nbsp;
+      </li>
+
+      <li class="nav-item dropdown">
+
+        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown"
+
+          aria-haspopup="true" aria-expanded="false">
+
+          Events
+
+        </a>
+
+        <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+          <a class="dropdown-item" href='/events#page1' routerLinkActive='active'> event1</a>
+          <a class="dropdown-item" href='/events#page2' routerLinkActive='active'>event2 </a>
+          <div class="dropdown-divider"></div>
+          <a class="dropdown-item" href='/events#page3' routerLinkActive='active'> event3</a>
+        </div>&nbsp;
+      </li>
+
+       
+
+
+  
+
+
+      <li class="nav-item">
+        <a class="nav-link disabled" routerLink='/welthplan' routerLinkActive='active'>Wealth Plans &nbsp;</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link disabled" routerLink='/thecube' routerLinkActive='active'>The Cube &nbsp;</a>
+      </li>
+
+    </ul>
+
+    <form class="form-inline my-2 my-lg-0"> &emsp;&emsp;&emsp;
+      <button class="btn btn-outline-primary" *ngIf="user.ishidden" style="width: 120px; border: 2px solid rgb(11, 35, 253);"
+      routerLink='/login' routerLinkActive='active' type="button"
+        data-toggle="modal" data-target="#loginModal"><span style="color:rgb(11, 35, 253); "><b>
+          LogIn</b></span></button>
+
+          <button class="btn btn-outline-primary" *ngIf="!user.ishidden" style="width: 120px; border: 2px solid rgb(11, 35, 253);"
+      routerLink='/xyzcompany' routerLinkActive='active' type="button"
+        data-toggle="modal" data-target="#loginModal" (click)="user.logout()">
+        <span style="color:rgb(11, 35, 253); "><b>
+          LogOut</b></span></button>
+    </form> 
+
+  </div>
+</nav>

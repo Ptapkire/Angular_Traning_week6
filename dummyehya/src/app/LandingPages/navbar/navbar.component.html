@@ -1,0 +1,99 @@
+<nav class="navbar navbar-expand-lg navbar-light py-4 ">
+
+  <img src="assets/images/ehyaMang.png" width="300" height="80">
+
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+    aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+    <ul class="navbar-nav ml-auto">
+      <li class="nav-item active">
+        
+        <a class="nav-link" routerLink='/home' routerLinkActive='active'>Home &nbsp;<span class="sr-only">(current)</span></a>
+      </li>
+
+      
+
+
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown"
+          aria-haspopup="true" aria-expanded="false">
+          About us
+        </a>
+        <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+          <a class="dropdown-item" routerLink='/contactus' routerLinkActive='active'>Contact Us</a>
+          <a class="dropdown-item" routerLink='/ourvision' routerLinkActive='active'>Our Vision</a>
+        </div>&nbsp;
+      </li>
+
+
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown"
+          aria-haspopup="true" aria-expanded="false">
+          Events
+        </a>
+        <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+          <a class="dropdown-item" href="#">Action</a>
+          <a class="dropdown-item" href="#">Another action</a>
+          <div class="dropdown-divider"></div>
+          <a class="dropdown-item" href="#">Something else here</a>
+        </div>&nbsp;
+      </li>
+      <li class="nav-item">
+        <a class="nav-link disabled" routerLink='/welthplan' routerLinkActive='active'>Wealth Plans &nbsp;</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link disabled" routerLink='/thecube' routerLinkActive='active'>The Cube &nbsp;</a>
+      </li>
+
+    </ul>
+
+    <form class="form-inline my-2 my-lg-0"> &emsp;&emsp;&emsp;
+      <button class="btn btn-outline-primary" style="width: 120px; border: 2px solid rgb(11, 35, 253);" type="button"
+        data-toggle="modal" data-target="#loginModal"><span style="color:rgb(11, 35, 253); "><b>Log
+            in</b></span></button>
+    </form>
+
+
+
+    <div class="modal fade" id="loginModal" tabindex="-1" role="dialog" aria-labelledby="loginModalLabel"
+      aria-hidden="true">
+
+      <div class="modal-dialog" role="document">
+
+        <div class="modal-content">
+
+          <div class="modal-header">
+
+            <h5 class="modal-title" id="exampleModalLabel">Login to ehya Wealth Management</h5>
+
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+
+              <span aria-hidden="true">&times;</span>
+
+            </button>
+
+          </div>
+
+          <div class="modal-body">
+            <!--===========Login Form=================-->
+            <form #userform="ngForm" (ngSubmit)="Submitdata(userform)" >
+              <div class="form-group">
+                <label for="inputEmaillogin">Username</label>
+                <input type="text" name ="user" class="form-control"  aria-describedby="emailHelp" [(ngModel)]="username">
+               </div>
+              <div class="form-group">
+                <label for="inputPasswordlogin">Password</label>
+                <input type="password" class="form-control"  name="pass" [(ngModel)]="pass">
+              </div>
+              <button type="submit" class="btn btn-primary" >Login</button>
+            </form>
+            <!--===========Login Form End=================-->
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>

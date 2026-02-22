@@ -1,0 +1,49 @@
+
+
+<div class="routing container" id="register">
+  <h3 style="text-align: center;">Register Here</h3>
+  <br>
+  <div class="form-group">
+    <form (ngSubmit)="register()">
+      <div class="user-name">
+        <input
+          type="text"
+          class="border border-primary form-control"
+          placeholder="email"
+          required
+          name="email"
+          #emailField="ngModel"
+          [(ngModel)]="email"
+        />
+        <div *ngIf="emailField.errors && emailField.hasError('required')">
+         
+        </div>
+      </div>
+      <br>
+      <div class="password">
+        <input
+          type="password"
+          class="border border-primary form-control"
+          placeholder="Password"
+          required
+          name="password"
+          #passwordField="ngModel"
+          [(ngModel)]="password"
+        />
+        <div *ngIf="passwordField.errors && passwordField.hasError('required')">
+          
+        </div>
+      </div>
+      <br>
+      <div >
+        <button class="btn btn-primary btn-lg btn-block" type="submit">Register</button>
+      </div>
+      <br>
+      <div>
+        Already have an account?
+        
+        <a routerLink="/login"> Log In here</a>
+      </div>
+    </form>
+  </div>
+</div>

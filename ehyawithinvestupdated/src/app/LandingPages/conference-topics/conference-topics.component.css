@@ -1,0 +1,42 @@
+.container {
+  display:flex;
+   flex-wrap: wrap;
+  align-content: space-evenly;
+  }
+  .container img{
+  width:50%;
+  }
+
+  .manage {
+    color: #19b919;
+    background-color: #bce0b6;
+    height: 29px;
+    width: 135px;
+    margin-left: 6rem;
+    border-radius: 20px;
+    padding: 3px 22px;
+    font-size: 16px;
+}
+
+.head{
+  padding: 2px 5px;
+  margin: -222px 5px;
+  color: aliceblue;
+
+
+}
+.row{
+
+  padding: 0px 70px;
+    margin-left: 19px;
+}
+
+.line{
+  margin: 221px 5px;
+}
+
+.para{
+  padding: 17px 19px;
+    margin: 220px 5px;
+    color: aliceblue;
+}

@@ -1,0 +1,57 @@
+
+    <div class="routing container">
+        <div class="row">
+            <div class="col-6">
+                <img class="img1" src="/assets/images/structure.PNG">
+            </div>
+            <div class="col-4 loginArea">
+                <h2>Welcome back.</h2>
+                 <br>
+                  <a href="https://www.google.com" >
+                    <button class="btn btn-primary btn-lg btn-block" type="button"  >Sign in with Google</button>
+                  </a>
+                 <br>
+                <!-- <a class="nav-link btn border border-primary p-1" type="button" style="background: #0d6efd;color:white" >
+                    <img src="../../../assets/google.png" style="float: left;width: 8%;background: white;
+                    padding: 4px;margin-top: -1px;"> Sign in with Google</a>
+                <p class="mt-4">or, sign in with Email</p> -->
+                <div>
+                    <div class="form-group">
+                        <form (ngSubmit)="login()">
+                            <label style="float: left;" class="mb-2">Email Address</label><br>
+                            <input type="email" class="border border-primary form-control" placeholder="Enter email"
+                            #emailField="ngModel" [(ngModel)]="email" name="email"><br>
+                            <div *ngIf="emailField.errors && emailField.hasError('required')">email is Mandatory</div>
+                            <label style="float: left;" class="mb-2">Password</label><br>
+                            <input type="password" class="border border-primary form-control" placeholder="Enter password"
+                            #passwordField="ngModel" [(ngModel)]="password" name="password"><br>
+                            <div *ngIf="passwordField.errors && passwordField.hasError('required')">Password is Mandatory</div>
+                            <div style="float: left;">
+
+                                <input type="checkbox" checked style="margin-right:6px ;"><span>Keep me sign in</span>
+                            </div>
+                            <a href="/" style="float: right;">Forgot Password?</a><br>
+                            <br>
+                            <div style="width: 100%;">
+                                <button class="btn btn-primary btn-lg btn-block" type="submit">Sign in</button>
+                                <br>
+                                <div>
+                                    Don't have an account?
+                                    
+                                    <a routerLink="/register"> SignUp now</a></div>
+                            </div>
+                        </form>
+                    </div>
+
+                </div>
+
+                <div class="form-group">
+               
+    
+            </div>
+        </div>
+
+
+
+
+  

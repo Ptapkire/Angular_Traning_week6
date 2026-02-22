@@ -1,0 +1,123 @@
+.footall{
+    background-color: rgb(4, 10, 44);
+    text-align: left;
+  }
+
+  .bend{
+    background-color: rgb(244, 250, 255);
+    height: 10em;
+    border-bottom-left-radius: 100%;
+    border-bottom-right-radius: 100%;
+
+  }
+  .foothead{
+
+    margin-top: 4em;
+    color: white;
+    
+    padding-bottom: 2em;
+  }
+  #footinput{
+    width: 20em;
+    margin: auto;
+    margin-left: 1em;
+    
+    
+  }
+  #deadline{
+    margin-top: 2em;
+    font-weight: 150;
+    color: rgb(151, 155, 206);
+    
+  } 
+
+  
+
+  #footcol2{
+
+    /*border: 1px solid white;*/
+
+    padding-left: 3em;
+
+  }
+  #footrow1{
+
+    padding: 2em;
+
+    width: 25rem;
+
+    margin-left: 0em;
+
+    margin-bottom: -28px;
+
+    box-shadow: -47px 75px 87px 2px rgba(98,77,115,0.49);
+
+  -webkit-box-shadow: -47px 75px 87px 2px rgba(98,77,115,0.49);
+
+  -moz-box-shadow: -47px 75px 87px 2px rgba(98,77,115,0.49);
+
+  /*box-shadow: -10px 75px 25px 2px rgba(74, 74, 95, 0.75);*/
+
+  }
+
+  #footrow2{
+
+    padding: 2em;
+
+    width: 25rem;
+
+    margin-top: 125px;
+
+    margin-left: 3em;
+
+    margin-bottom: -250px;
+
+    
+
+  }
+  #footrow11{
+
+    font: 1.3em sans-serif;
+    font-weight: 250;
+    color: rgba(4, 4, 109, 0.938); 
+
+  }
+
+  #footrow21{
+    font: 1.3em sans-serif;
+    font-weight: 250;
+    color: rgba(4, 4, 109, 0.938); 
+
+  }
+
+  #footrow12{
+
+    padding-left: 3rem;
+
+    font-size: 1em;
+
+    color: grey;
+
+  }
+
+  #footrow22{
+
+    padding-left: 3rem;
+
+    font-size: 1em;
+
+    color: grey;
+
+  }
+
+  #icon{
+
+    border: 1px solid blue;
+
+    border-radius: 4px;
+
+    padding: 2px;
+
+    
+
+  }

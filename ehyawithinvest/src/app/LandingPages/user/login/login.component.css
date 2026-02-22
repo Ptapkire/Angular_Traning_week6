@@ -1,0 +1,30 @@
+ .img1{
+    width: 100%;
+    height:150%;
+}
+
+ .loginArea{
+     margin-top: 5%;
+    margin-left: 10%;
+ }
+ .signIn{
+    margin: 8% 0%;
+ }
+ .img1{
+   width: 100%;
+   height:120%;
+}
+
+.loginArea{
+    margin-top: 5%;
+   margin-left: 10%;
+}
+.signIn{
+   margin: 8% 0%;
+}
+input::placeholder{
+  font-size: 14px;
+}
+a{
+   text-decoration: none;
+}

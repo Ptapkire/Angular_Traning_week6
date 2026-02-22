@@ -1,0 +1,43 @@
+
+
+    <h6 style=text-align:center>TESTIMONIALS
+    </h6>
+    <h1 style=text-align:center> What our customer have to says
+    </h1>
+
+<div class="container">
+    
+    <div class="row">
+        <div class="col" *ngFor="let review of this.reviews$ | async" >
+        <!-- [review]="review" > -->
+            
+           
+            <div class="row-body">
+                <p>&#11088; &#11088; &#11088; &#11088; &#11088;</p>
+
+                <div>{{review.comment}}</div>
+                <div><img src="{{review.url}}">
+                    {{review.name}}<br>
+                    &#10004;{{review.mark}}
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="stl">
+        <div class="row" style="margin-top: 100px;">
+            <div class="col" *ngFor="let content of this.contents$ | async">
+                <div class="row-body">
+
+
+                    <img src="{{content.url}}">
+                    <div>{{content.name}}</div>
+
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
